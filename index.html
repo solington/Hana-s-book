@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Words for Hana</title><style>*{box-sizing:border-box}body{margin:0;background:#faf5ef;color:#48332e;font-family:Georgia,serif}main{max-width:640px;margin:auto;padding:48px 22px}header{text-align:center;margin-bottom:42px}.heart{color:#ad7d80;font-size:34px}h1{font-size:clamp(32px,8vw,48px);font-weight:normal;font-style:italic;margin:12px 0}header p{color:#8c736a;font-style:italic}article{background:#fffaf6;border:1px solid #e9d9d0;border-radius:16px;padding:26px;margin:18px 0;line-height:1.8}time{color:#956e70;font-size:13px}h2{font-weight:normal;font-size:23px;margin:10px 0}article p{white-space:pre-wrap}footer{text-align:center;color:#8c736a;font-size:14px;margin-top:40px}</style></head><body><main><header><div class="heart">♡</div><h1>Words for Hana</h1><p>A collection of my love for you.</p></header><section id="letters"></section><footer>With love, Sohail ♡</footer></main><script>
+// Add each new letter at the top of this list. Keep the quotation marks and commas.
+const letters = [
+// {date: "19 December 2026", title: "Goodnight, my love", message: `Write your message here.`},
+];
+const section=document.getElementById('letters');
+if(!letters.length){const p=document.createElement('p');p.style.textAlign='center';p.textContent='Our first letter is coming soon. ♡';section.append(p)}
+for(const letter of letters){const a=document.createElement('article');for(const [tag,value] of [['time',letter.date],['h2',letter.title],['p',letter.message]]){const e=document.createElement(tag);e.textContent=value;a.append(e)}section.append(a)}
+</script></body></html>
